@@ -1,4 +1,5 @@
 import 'package:material_ui/material_ui.dart';
+
 import 'quiz_screens.dart';
 
 class ResultScreen extends StatelessWidget {
@@ -13,7 +14,6 @@ class ResultScreen extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-
     double percentage = (score / totalQuestions) * 100;
 
     String message;
@@ -40,7 +40,6 @@ class ResultScreen extends StatelessWidget {
               mainAxisAlignment: MainAxisAlignment.center,
 
               children: [
-
                 Icon(
                   Icons.emoji_events_rounded,
                   color: Color(0xFF8B5CF6),
@@ -62,10 +61,7 @@ class ResultScreen extends StatelessWidget {
 
                 Text(
                   'Quiz Completed',
-                  style: TextStyle(
-                    color: Colors.grey,
-                    fontSize: 18,
-                  ),
+                  style: TextStyle(color: Colors.grey, fontSize: 18),
                 ),
 
                 SizedBox(height: 35),
@@ -81,10 +77,7 @@ class ResultScreen extends StatelessWidget {
 
                 Text(
                   '${percentage.toStringAsFixed(0)}%',
-                  style: TextStyle(
-                    color: Colors.white70,
-                    fontSize: 24,
-                  ),
+                  style: TextStyle(color: Colors.white70, fontSize: 24),
                 ),
 
                 SizedBox(height: 35),
@@ -99,11 +92,9 @@ class ResultScreen extends StatelessWidget {
                   ),
 
                   child: Row(
-                    mainAxisAlignment:
-                        MainAxisAlignment.spaceEvenly,
+                    mainAxisAlignment: MainAxisAlignment.spaceEvenly,
 
                     children: [
-
                       Column(
                         children: [
                           Text(
@@ -156,8 +147,7 @@ class ResultScreen extends StatelessWidget {
                     Navigator.pushReplacement(
                       context,
                       MaterialPageRoute(
-                        builder: (context) =>
-                            const QuizScreen(),
+                        builder: (context) => const QuizScreen(),
                       ),
                     );
                   },
@@ -166,10 +156,7 @@ class ResultScreen extends StatelessWidget {
                     backgroundColor: Color(0xFF8B5CF6),
                     foregroundColor: Colors.white,
 
-                    padding: EdgeInsets.symmetric(
-                      horizontal: 60,
-                      vertical: 20,
-                    ),
+                    padding: EdgeInsets.symmetric(horizontal: 60, vertical: 20),
 
                     shape: RoundedRectangleBorder(
                       borderRadius: BorderRadius.circular(30),
@@ -178,10 +165,7 @@ class ResultScreen extends StatelessWidget {
 
                   child: Text(
                     'Restart Quiz',
-                    style: TextStyle(
-                      fontSize: 18,
-                      fontWeight: FontWeight.bold,
-                    ),
+                    style: TextStyle(fontSize: 18, fontWeight: FontWeight.bold),
                   ),
                 ),
 
@@ -194,10 +178,7 @@ class ResultScreen extends StatelessWidget {
 
                   child: Text(
                     'Back to Home',
-                    style: TextStyle(
-                      color: Colors.white70,
-                      fontSize: 16,
-                    ),
+                    style: TextStyle(color: Colors.white70, fontSize: 16),
                   ),
                 ),
               ],
@@ -208,4 +189,3 @@ class ResultScreen extends StatelessWidget {
     );
   }
 }
-    
