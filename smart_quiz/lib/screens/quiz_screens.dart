@@ -1,5 +1,6 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:smart_quiz/data/questions.dart';
+import 'result_screen.dart';
 class QuizScreen extends StatefulWidget {
   const QuizScreen({super.key});
   @override
@@ -22,10 +23,11 @@ class _QuizScreenState extends State<QuizScreen>{
         score ++;
       }
     if (questionIndex == questions.length - 1) {
-      debugPrint('Quiz Completed');
-      debugPrint('Score: $score/${questions.length}');
       selectedAnswer = null;
-      return;
+      Navigator.pushReplacement(
+        context,
+        MaterialPageRoute(builder: (context) => ResultScreen(score: score, totalQuestions: questions.length),)
+      );
     }
     setState(() {
       questionIndex++;
@@ -42,7 +44,7 @@ class _QuizScreenState extends State<QuizScreen>{
       padding: EdgeInsets.all(25),
 
       child: Column(
-        mainAxisAlignment: MainAxisAlignment.center,
+        mainAxisAlignment: MainAxisAlignment.center, 
 
         children: [
 
