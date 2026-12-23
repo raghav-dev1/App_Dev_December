@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'data/questions.dart';
+import 'screens/quiz_screens.dart';
 void main() {
   runApp(const SmartQuiz());
 }
@@ -11,7 +11,8 @@ class SmartQuiz extends StatelessWidget {
   Widget build(BuildContext context) {
     return MaterialApp(
       debugShowCheckedModeBanner: false,
-      home: Scaffold(
+      home: Builder(
+        builder: (context) => Scaffold(
         backgroundColor: Colors.black,
         body: Center(
           child: Column(
@@ -51,10 +52,10 @@ class SmartQuiz extends StatelessWidget {
               SizedBox(height: 25),
               ElevatedButton(
                 onPressed: (){ 
-                  debugPrint(questions[0]['question']);
-                  debugPrint(questions[0]['options'].toString());
-                  debugPrint(questions[0]['answer'].toString());
-                  debugPrint(questions.length.toString());
+                  Navigator.push(
+                    context,
+                    MaterialPageRoute(builder: (context) => const QuizScreen()),
+                  );
                 },
                 style: ElevatedButton.styleFrom(
                   backgroundColor: Colors.amber,
@@ -78,6 +79,7 @@ class SmartQuiz extends StatelessWidget {
           )
         )
       ),
+     ),
     );
   }
 }
