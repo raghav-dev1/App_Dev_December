@@ -3,12 +3,6 @@
 
 A timed Flutter quiz by **Raghav Khandelwal** for the Week 01 App Development minor project. Answer 10 questions about Flutter, Dart and computing, then review your score and try again.
 
-## Screenshots
-
-| Start a round | Select an answer | Review your score |
-| :---: | :---: | :---: |
-| ![Smart Quiz welcome screen with Start Quiz button](screenshots/welcome.png) | ![Dart selected on question one with the countdown visible](screenshots/question.png) | ![Results showing eight correct answers and two incorrect answers](screenshots/results.png) |
-
 ## How to play
 
 1. Choose **Start Quiz**. Each question has four options and a fresh 60-second countdown.
